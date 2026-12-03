@@ -11,7 +11,6 @@
 <img src="https://komarev.com/ghpvc/?username=sudatti624&label=VIEWS&color=2c5364&style=for-the-badge" />
 <a href="https://github.com/sudatti624?tab=followers"><img src="https://img.shields.io/github/followers/sudatti624?label=FOLLOWERS&style=for-the-badge&color=203a43&labelColor=0f2027" /></a>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=sudatti624&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=5EEAD4&icon_color=5EEAD4&text_color=c9d1d9&rank_icon=github" />
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudatti624&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=5EEAD4&text_color=c9d1d9" />
 <img height="150" src="https://streak-stats.demolab.com?user=sudatti624&hide_border=true&background=0d1117&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
 
